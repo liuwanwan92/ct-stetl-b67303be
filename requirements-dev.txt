@@ -1,0 +1,5 @@
+nose2
+cov-core
+Sphinx
+flake8
+pylint

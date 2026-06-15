@@ -1,0 +1,7 @@
+Deprecated>1
+GDAL==3.8.4
+Jinja2>3
+lxml>5
+MarkupSafe>2
+psycopg2-binary>2
+wrapt>1
